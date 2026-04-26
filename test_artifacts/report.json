@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Landing page renders masthead",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Empty-state lede shown before any audio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Sidebar shows 'Specimen'",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Sidebar shows 'Window'",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Sidebar shows 'Decomposition'",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Sidebar shows 'load demo tone'",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Section rendered: The Specimen",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Section rendered: Decomposition",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Section rendered: Components as Waveforms",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Section rendered: Reconstruction Audit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Section rendered: Spectral Surgery",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "At least one <audio> player present",
+    "ok": true,
+    "detail": "count=5"
+  },
+  {
+    "name": "Metric values rendered",
+    "ok": true,
+    "detail": "values=['0.00e+00', 'inf dB', '0.0339', '21.5 dB', '0.0044', '39.3 dB']"
+  },
+  {
+    "name": "Full-IDFT SNR > 100 dB (round-trip near-exact)",
+    "ok": true,
+    "detail": "SNR=inf dB"
+  },
+  {
+    "name": "Pure-tone tab opens & shows synth controls",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Solo-bands tab opens & shows pass-band slider",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Remove-bands tab opens & shows controls",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "No JavaScript errors in console",
+    "ok": true,
+    "detail": ""
+  }
+]
